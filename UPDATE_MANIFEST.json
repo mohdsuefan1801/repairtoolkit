@@ -1,0 +1,14 @@
+{
+  "name": "RepairToolKit Flash Manifest",
+  "version": "2026.11.29",
+  "generated": "2026-11-29",
+  "notes": "GitHub raw HTTPS manifest. RepairToolKit verifies SHA256 before replacing files.",
+  "base_url": "https://raw.githubusercontent.com/mohdsuefan1801/repairtoolkit/main",
+  "files": [
+    {
+      "path": "RepairToolKit.exe",
+      "sha256": "30A74EE578A6425B627B1F2A68A2E9A6E2F9F1A08E6250C09AF18D0C0755FC98",
+      "url": "https://raw.githubusercontent.com/mohdsuefan1801/repairtoolkit/main/RepairToolKit.exe"
+    }
+  ]
+}
